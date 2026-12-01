@@ -57,7 +57,7 @@
   --channel-unread: var(--main-color); /* unread channel text color [default: var(--main-color)] */
   --channel-unread-hover: var(--hover-color); /* unread channel hover color [default: var(--hover-color)] */
   /* ACCESSIBILITY */
-  --focus-color: var(--main-color); /* outline when pressing TAB key [default: var(--main-color)] */
+  --focus-color: var(--local-theme-focus); /* outline when pressing TAB key */
 }
 
 /* THEME SPECIFIC SHADING */
@@ -106,3 +106,22 @@
 }
 
 /* ADD ADDITIONAL CSS BELOW HERE */
+
+/* Keyboard focus and reduced motion */
+:root { --local-theme-focus: #9ddbff; }
+.theme-light { --local-theme-focus: #00569b; }
+
+#app-mount :where(button, a[href], input, select, textarea, [tabindex], [role="button"]):focus-visible {
+    outline: 2px solid var(--local-theme-focus);
+    outline-offset: 2px;
+}
+
+@media (forced-colors: active) {
+    :root, .theme-light { --local-theme-focus: Highlight; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :where(button, a[href], input, select, textarea, [tabindex], [role="button"]) {
+        transition-duration: 0s !important;
+    }
+}
