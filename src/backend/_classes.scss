@@ -1606,21 +1606,25 @@ $classes: (
   ),
 
   'serverBoosts': (
-    'container': 'container__89463',
-    'contentContainer': 'contentContainer__89463',
+    'container': 'container_rhYbEd',
+    'contentContainer': 'contentContainer_rhYbEd',
     'parentCard': 'parentContainer_POHM-Y',
     'sidebarContainer': 'sidebarContainer_rhYbEd',
 
     'card': 'container_POHM-Y',
     'cardActive': 'active_POHM-Y',
     'cardWarning': 'warning_POHM-Y',
+    'progressBackground': 'boostProgressBackground_POHM-Y',
+    'levelGem': 'boostContainer_nFRzXP',
+    'levelGemActive': 'boostContainerActive_nFRzXP',
 
-    'sidebarCard': 'container__6c253',
+    'sidebarCard': 'containerCompact_tPWp69',
   ),
 
   'chatForm': (
     'form': 'form_z_gUBg',
     'formWithLoadedChatInput': 'formWithLoadedChatInput_z_gUBg',
+    'longerMessagesUpsell': 'messageLengthUpsellContainer_HMJaME',
     // the two below were both applied on a disabled chat and an enabled one. second one has the background. still unsure about it.
     'channelBottomBarArea': 'channelBottomBarArea_z_gUBg',
     'channelTextArea': 'channelTextArea_2x8-Qn',
@@ -2070,6 +2074,8 @@ $classes: (
     'container': 'shopContainer_XBXDcd',
 
     'orbWalletContainer': 'orbWalletContainer_hSuDqh',
+    'orbWalletCard': 'orbWalletPrimaryCard_OqyRup',
+    'orbChallengesCard': 'orbChallengesCard_hSuDqh',
     
     // featured
     'featured': 'shop_XBXDcd',
@@ -2132,12 +2138,9 @@ $classes: (
 
   'boost': (
     'scroller': 'scroller_0jpYct',
-    'headerWave': 'headerWave__1dfae',
-    'bodyWave': 'bodyWave__1dfae',
-    'topPerksCard': 'topPerksCard__3add8',
-    'card': 'card__4d7bb',
-    'faq': 'wrapper__5b98e',
-    'footerPopout': 'innerWrapper_b4589b',
+    'card': 'card_c_ash1',
+    'faq': 'wrapper_EVXXpI',
+    'footerPopout': 'innerWrapper_RcIw1d',
   ),
 
   // kinda bad name. in desktop visual refresh, appears at the top as the first child under #{c(main base)}.
@@ -3290,12 +3293,19 @@ $classes: (
         'container': 'container_rmCN9_',
         'outer': 'outer_rmCN9_',
         'inner': 'inner_rmCN9_',
+        'addIconPath': 'addStatusIconColor_rmCN9_',
 
         // hover over own status
         'tooltip': 'tooltip_ZDdyhE',
         'tooltipContent': 'tooltipContent_ZDdyhE',
         'caretIcon': 'caretIcon_ZDdyhE',
         'caretFill': 'caretFill_ZDdyhE',
+      ),
+
+      'private': (
+        'banner': 'privateBanner_qFxhTm',
+        'info': 'privateInfo_qFxhTm',
+        'userInfo': 'userInfo_qFxhTm',
       ),
 
       // Banners are in their own line. The SVG Wrapper is in its own line.
@@ -3478,6 +3488,9 @@ $classes: (
     
     'noticeRegion': 'noticeRegion_jnk11m',
     'noticeContainer': 'container_aTnRjo',
+
+    'panelDecoration': 'decorationWrapper_nNq2Vb',
+    'panelDecorationSticky': 'sticky_nNq2Vb',
 
     'card': (
       // These are likely all over the app but are best found in settings.
@@ -3703,9 +3716,10 @@ $classes: (
     ),
 
     'boost': (
-      'guildContainer': 'guildContainer__5dba5',
-      'appliedBoostContainer': 'appliedBoostContainer_ceb06a',
-      'boostContainer': 'boostContainer_ceb06a',
+      'guildCard': 'card_rH8mBz',
+      'subscriptionRow': 'guildBoostingSubscriptionRow_Utn6JC',
+      'subscriptionRowBody': 'guildBoostingSubscriptionRowBody_Utn6JC',
+      'subscriptionRowBackground': 'guildBoostingSubscriptionRowBackground_Utn6JC',
 
 
       'transerSelectGuild': 'selectGuild_9g3egx',
@@ -3721,11 +3735,15 @@ $classes: (
       'noItemsIconCredits': 'noItemsIcon_NedsCW',
       'detailsBlock': 'detailsBlock_4VCFtm',
       'billingInformation': 'billingInformation_4VCFtm',
+      'duplicateRow': 'dupSubscriptionRow_4VCFtm',
+      'paymentBanner': 'paymentBanner_4VCFtm',
     ),
 
     'gift': (
       'promotionCard': 'promotionCard_NnWqs2',
+      'emptyState': 'emptyState_NnWqs2',
       'codeRedemptionRedirect': 'codeRedemptionRedirect_a706ba',
+      'badgeFooter': 'footerSection_qZFuGA',
     ),
 
     'billing': (
@@ -3761,6 +3779,10 @@ $classes: (
       'themesTitle': 'title_QF5mJe',
       'themesPremiumIcon': 'premiumIcon_QF5mJe',
       'themesTryItOutButton': 'tryItOutButtons_A7cGXu',
+      'colorThemesBackground': 'colorThemesBackground_A7cGXu',
+      'colorThemesBackgroundTrial': 'trialColorThemesBackground_A7cGXu',
+      'colorThemesBackgroundTrialLight': 'lightTrialColorThemesBackground_A7cGXu',
+      'customThemesBanner': 'container_yH_g_W',
 
       'selectedCircle': 'selectionCircle_IhyaN_',
       'checkmarkCircle': 'checkmarkCircle_IhyaN_',
@@ -3769,6 +3791,11 @@ $classes: (
 
     'accessability': (
       'preview': 'preview_TpS9Es',
+    ),
+
+    'system': (
+      'serviceContainer': 'systemServiceContainer_SyS-19',
+      'serviceTextContainer': 'systemServiceTextContainer_SyS-19',
     ),
 
     'voice': (
@@ -4079,6 +4106,12 @@ $classes: (
     // the line this on appears to be the only rule.
     'loading': (
       'popout': 'loadingPopout_W1M4B-',
+    ),
+
+    'guildProfile': (
+      'container': 'container_klbANn',
+      'spinner': 'spinnerContainer_klbANn',
+      'upsell': 'upsell_zKYD_f',
     ),
 
     // Shoody name? Yes. Multiple modals use it? Also yes, sadly.
@@ -4465,7 +4498,9 @@ $classes: (
     // In voice call, open up the sound board
     'soundboard': (
       'picker': 'picker_1lN7Eh',
-      'refresh': 'refresh__09f65',
+      'quickAccess': 'container_KljP7l',
+      'quickAccessUpsell': 'upsellBanner_KljP7l',
+      'popout': 'popout_O-mBJ2',
       // less compact version, appears to be the "new" version that is being used.
       'header': 'header_6EKaag',
       'searchWrapper': 'wrapper_xdTfZL',

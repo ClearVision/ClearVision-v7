@@ -46,6 +46,10 @@
 #{c(chatForm sendButtonActiveChild)} {
   color: cv('icon.strong');
 }
+#{c(chatForm longerMessagesUpsell)} {
+  background: cv('shading.popout');
+  box-shadow: none;
+}
 :is(#{c(main themeLight)}, #{c(main themeDark)}) {
   #{c(chatForm sendButton)} {
     &:is(:focus, :focus-within, :hover) {

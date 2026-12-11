@@ -65,6 +65,12 @@
     display: none;
   }
 }
+#{c(profile status addIconPath)} {
+  fill: cv('color.main');
+  #{c(profile status outer)}:hover & {
+    fill: cv('color.hover');
+  }
+}
 #{c(profile status tooltip)} {
   background: cv('shading.popout');
   box-shadow: none;
@@ -165,4 +171,14 @@
 }
 #{c(profile panel)} {
   background: cv('shading.popout');
+}
+
+#{c(profile outer)}:not(#{c(profile customTheme)}) {
+  #{c(profile private banner)} {
+    background-color: cv('shading.card');
+  }
+  #{c(profile private info)} {
+    background: cv('shading.card');
+    border-radius: 8px;
+  }
 }

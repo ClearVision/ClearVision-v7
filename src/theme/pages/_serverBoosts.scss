@@ -25,11 +25,24 @@
   }
 }
 
+#{c(serverBoosts levelGem)}:not(#{c(serverBoosts levelGemActive)}) {
+  background: cv('shading.popout');
+}
+#{c(serverBoosts progressBackground)} {
+  &,
+  &#{c(serverBoosts cardActive)},
+  #{c(serverBoosts parentCard)}:is(:hover, :focus-within) &,
+  #{c(serverBoosts parentCard)}:is(:hover, :focus-within) &#{c(serverBoosts cardActive)} {
+    border-color: transparent;
+  }
+}
+
 // SIDEBAR
 #{c(serverBoosts sidebarContainer)} {
   background: hsl(from cv('shading.bg') h s l/calc(cv('shading.percent') * 0.3));
 }
 #{c(serverBoosts sidebarCard)} {
-  background: transparent;
-  border: none;
+  background: cv('shading.card');
+  border-color: transparent;
+  box-shadow: none;
 }

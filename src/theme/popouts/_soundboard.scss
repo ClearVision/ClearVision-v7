@@ -1,8 +1,20 @@
 @use 'backend' as *;
 
-:is(#{c(popouts soundboard picker)}, #{c(popouts soundboard picker)}#{c(popouts soundboard refresh)}) {
+#{c(popouts soundboard picker)} {
   background: cv('shading.popout');
   box-shadow: none;
+}
+#{c(popouts soundboard quickAccess)},
+#{c(popouts soundboard quickAccessUpsell)} {
+  background: cv('shading.popout');
+  border: none;
+}
+#{c(popouts soundboard popout)} {
+  background: cv('shading.popout');
+  box-shadow: none;
+  &::before {
+    box-shadow: none;
+  }
 }
 
 // CATEGORY

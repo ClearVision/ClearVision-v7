@@ -199,16 +199,37 @@
 }
 
 // SERVER BOOST
-#{c(userSettings boost guildContainer)},
-#{c(userSettings boost boostContainer)} {
+#{c(userSettings boost guildCard)} {
   background: cv('shading.card');
+  border-color: transparent;
 }
-#{c(userSettings boost appliedBoostContainer)} {
+#{c(userSettings boost subscriptionRow)} {
+  background: cv('shading.card');
+  border-color: transparent;
+}
+#{c(userSettings boost subscriptionRowBackground)} {
   background: transparent;
 }
 
 // SUBSCRIPTIONS
-#{c(userSettings subscriptions detailsBlock)} {
+#{c(userSettings subscriptions detailsBlock)},
+#{c(userSettings subscriptions noItemsCardSubs)},
+#{c(userSettings subscriptions nItemsCardCredits)} {
+  background: cv('shading.card');
+  border-color: transparent;
+}
+#{c(userSettings subscriptions duplicateRow)}::after,
+#{c(userSettings subscriptions paymentBanner)} {
+  background: cv('shading.cardAlt');
+}
+#{c(userSettings gift promotionCard)} {
+  background: cv('shading.card');
+  border-color: transparent;
+}
+#{c(userSettings gift emptyState)} {
+  background: cv('shading.cardAlt');
+}
+#{c(userSettings gift badgeFooter)} {
   background: cv('shading.card');
 }
 
@@ -228,11 +249,28 @@
 }
 
 // APPEARANCE
+#{c(userSettings appearance colorThemesBackground)},
+#{c(userSettings appearance colorThemesBackgroundTrial)},
+#{c(userSettings appearance colorThemesBackgroundTrialLight)} {
+  background: cv('shading.card');
+  border-color: transparent;
+}
+#{c(userSettings appearance customThemesBanner)} {
+  background: cv('shading.card');
+}
 #{c(userSettings appearance selectedCircle)} {
   box-shadow: inset 0 0 0 4px cv('color.main');
 }
 #{c(userSettings appearance checkmark)} {
   color: cv('color.main');
+}
+
+#{c(userSettings accessability preview)} {
+  background: cv('shading.card');
+  border-color: transparent;
+}
+#{c(settings panelDecoration)}#{c(settings panelDecorationSticky)}::before {
+  background: cv('shading.popout');
 }
 
 
@@ -269,6 +307,11 @@
 #{c(userSettings keybinds defaultgroup)} {
   background: cv('shading.cardAlt');
   border: none;
+}
+
+#{c(userSettings system serviceContainer)} {
+  background: cv('shading.cardAlt');
+  border-color: transparent;
 }
 
 // ACTIVITY PRIVACY

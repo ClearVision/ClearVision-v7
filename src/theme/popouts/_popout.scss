@@ -9,3 +9,13 @@
 #{c(popouts loading popout)} {
   background: cv('shading.popout');
 }
+
+#{c(popouts guildProfile container)} {
+  box-shadow: none;
+}
+#{c(popouts guildProfile spinner)} {
+  background: cv('shading.popout');
+}
+#{c(popouts guildProfile upsell)} {
+  background: transparent;
+}

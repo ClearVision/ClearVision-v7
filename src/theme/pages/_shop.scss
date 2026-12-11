@@ -6,6 +6,9 @@
 #{c(shop container)} {
   background: none;
 }
+#{c(shop header)} {
+  background: hsl(from cv('shading.bg') h s l/calc(cv('shading.percent') * 0.5));
+}
 
 // TABS HOVER
 #{c(shop tab)}:hover {
@@ -15,6 +18,12 @@
 // ORBS
 #{c(shop orbWalletContainer)} {
   background: cv('shading.popout');
+}
+#{c(shop orbWalletCard)},
+#{c(shop orbChallengesCard)},
+#{c(shop orbCard)} {
+  background: cv('shading.card');
+  border-color: transparent;
 }
 
 // BROWSE
