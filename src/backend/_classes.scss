@@ -2090,7 +2090,8 @@ $classes: (
     'loadingCardContent': 'productSkeletonContent_kIZjPZ',
     'loadingCardText': 'productSkeletonText_kIZjPZ',
     'loadingFeaturedHeading': 'skeletonHeading_b0Gizz',
-    'loadingFeatured': 'skeletonFeaturedBlock_b0Gizz',
+    'loadingFeatured': 'skeleton_nQ1zr7',
+    'loadingFeaturedLogo': 'skeletonLogo_nQ1zr7',
     // bottom of collection/shop all
 
     // cards
@@ -2335,7 +2336,6 @@ $classes: (
     'activityContainer': 'container_g7esM5',
     'activityContainerSelected': 'selected_g7esM5',
     'activityPopoutWrapper': 'popoutContentWrapper_R0WNX5',
-    'activityPopoutInteractionsHeader': 'interactionsContainerHeader_af3b89',
     'activityPopoutInteractions': 'interactionsContainer_R0WNX5',
     'activityPopoutShareToChannelButton': 'shareToChannelButton_R0WNX5',
 
@@ -2457,9 +2457,9 @@ $classes: (
   // DOES NOT APPLY TO TOP OF CHAT CHANNEL AREA.
   'role': (
     'root': 'root_nie4FD',
-    'role': 'role_dfa8b6',
-    'removeButton': 'roleRemoveButton_dfa8b6',
-    'removeIcon': 'roleRemoveIcon_dfa8b6',
+    'role': 'role_nie4FD',
+    'removeButton': 'roleRemoveButton_nie4FD',
+    'removeIcon': 'roleRemoveIcon_nie4FD',
     'circle': 'roleCircle_7RsUnm',
     'flowerStar': 'roleFlowerStar_nie4FD',
     'verifiedIcon': 'roleVerifiedIcon_nie4FD',
@@ -3385,7 +3385,7 @@ $classes: (
         'profileBody': 'profileBody_s3DB6Y',
         'profileButtons': 'profileButtons_s3DB6Y',
         'profileRolesSection': 'profileRolesSection_s3DB6Y',
-        'profileNote': 'profileNote__9c3be',
+        'profileNote': 'oldNote_nr7Zul' 'note_tbp_0j',
         
 
         // cannot find these but they're in the same rule as connections
@@ -3539,7 +3539,7 @@ $classes: (
     'closeButton': 'closeButton_e76OBR',
     'closeButtonKeybind': 'keybind_e76OBR',
     
-    'colorPickerPopout': 'customColorPicker_BorJ2C',
+    'colorPickerPopout': 'customColorPicker_kYsWla',
   ),
 
   'userSettings': (
